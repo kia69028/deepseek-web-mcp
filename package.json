@@ -1,0 +1,18 @@
+{
+  "name": "deepseek-web-mcp",
+  "version": "0.1.0",
+  "description": "基于 DeepSeek 官方 Search & Fetch API 的 MCP 服务器：联网搜索 + 网页抓取（Markdown）",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "test": "node test-client.mjs"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.13.0",
+    "zod": "^3.23.8"
+  }
+}

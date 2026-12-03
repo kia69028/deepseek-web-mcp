@@ -1,0 +1,4 @@
+node_modules/
+mock.log
+.env
+.DS_Store
